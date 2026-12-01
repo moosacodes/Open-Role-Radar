@@ -3109,3 +3109,9 @@
 # --- Seeded from SimplifyJobs listings ---
 - { company: Speechmatics, domain: speechmatics.com, adapter: ashby, tenant: speechmatics }
 - { company: HireHawk, domain: hirehawk.com, adapter: workable, tenant: hirehawk }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Blacksmith, domain: blacksmith.com, adapter: ashby, tenant: blacksmith }
+- { company: Coco Robotics, domain: coco-robotics.com, adapter: ashby, tenant: cocodelivery }
+- { company: SPLC, domain: splc.com, adapter: greenhouse, tenant: southernpovertylawcenter }
+- { company: Zynga, domain: zynga.com, adapter: greenhouse, tenant: zyngaearlycareers }

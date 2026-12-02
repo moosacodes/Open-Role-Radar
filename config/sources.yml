@@ -3115,3 +3115,13 @@
 - { company: Coco Robotics, domain: coco-robotics.com, adapter: ashby, tenant: cocodelivery }
 - { company: SPLC, domain: splc.com, adapter: greenhouse, tenant: southernpovertylawcenter }
 - { company: Zynga, domain: zynga.com, adapter: greenhouse, tenant: zyngaearlycareers }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Substrate Bio, domain: substrate-bio.com, adapter: ashby, tenant: ai-bio }
+- { company: Beamery, domain: beamery.com, adapter: ashby, tenant: beamery }
+- { company: FullStory, domain: fullstory.com, adapter: ashby, tenant: fullstory }
+- { company: Kin Insurance, domain: kin-insurance.com, adapter: ashby, tenant: kin }
+- { company: Engelhart, domain: engelhart.com, adapter: greenhouse, tenant: engelhart }
+- { company: Moloco, domain: moloco.com, adapter: greenhouse, tenant: moloco }
+- { company: Tensordyne, domain: tensordyne.com, adapter: greenhouse, tenant: tensordyne }
+- { company: Informed Solutions, domain: informed-solutions.com, adapter: workable, tenant: informed-solutions }

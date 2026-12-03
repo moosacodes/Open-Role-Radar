@@ -3125,3 +3125,14 @@
 - { company: Moloco, domain: moloco.com, adapter: greenhouse, tenant: moloco }
 - { company: Tensordyne, domain: tensordyne.com, adapter: greenhouse, tenant: tensordyne }
 - { company: Informed Solutions, domain: informed-solutions.com, adapter: workable, tenant: informed-solutions }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Mubit, domain: mubit.com, adapter: ashby, tenant: mubit }
+- { company: Ollama, domain: ollama.com, adapter: ashby, tenant: ollama }
+- { company: Sygaldry Technologies, domain: sygaldry-technologies.com, adapter: ashby, tenant: sygaldry-technologies }
+- { company: Twin Labs, domain: twin-labs.com, adapter: ashby, tenant: twin-so }
+- { company: Air, domain: air.com, adapter: greenhouse, tenant: air }
+- { company: "Langan Engineering & Environmental Services", domain: langan-engineering-environmental-services.com, adapter: greenhouse, tenant: langanengineeringandenvironmentalservicesllc }
+- { company: SpaceX, domain: spacex.com, adapter: greenhouse, tenant: spacexglobal }
+- { company: Diamond Foundry, domain: diamond-foundry.com, adapter: lever, tenant: diamondfoundry }
+- { company: Euromonitor, domain: euromonitor.com, adapter: workable, tenant: euromonitor }

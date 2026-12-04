@@ -3136,3 +3136,14 @@
 - { company: SpaceX, domain: spacex.com, adapter: greenhouse, tenant: spacexglobal }
 - { company: Diamond Foundry, domain: diamond-foundry.com, adapter: lever, tenant: diamondfoundry }
 - { company: Euromonitor, domain: euromonitor.com, adapter: workable, tenant: euromonitor }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Podium Automation, domain: podium-automation.com, adapter: ashby, tenant: podium-automation }
+- { company: Starfish Space, domain: starfish-space.com, adapter: ashby, tenant: starfish-space-inc }
+- { company: Cell Signaling Technology, domain: cell-signaling-technology.com, adapter: greenhouse, tenant: cellsignalingtechnology79 }
+- { company: Success Academy Charter School, domain: success-academy-charter-school.com, adapter: greenhouse, tenant: successacademycharterschool }
+- { company: CHIRP Robotics, domain: chirp-robotics.com, adapter: lever, tenant: chirprobotics }
+- { company: Sonatype, domain: sonatype.com, adapter: lever, tenant: sonatype }
+- { company: Costello Medical, domain: costello-medical.com, adapter: workable, tenant: costello-medical }
+- { company: Monarch Quantum, domain: monarch-quantum.com, adapter: workable, tenant: monarch-quantum }
+- { company: Pacific Defense, domain: pacific-defense.com, adapter: workable, tenant: pacific-defense }

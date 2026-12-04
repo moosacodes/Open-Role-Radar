@@ -3147,3 +3147,6 @@
 - { company: Costello Medical, domain: costello-medical.com, adapter: workable, tenant: costello-medical }
 - { company: Monarch Quantum, domain: monarch-quantum.com, adapter: workable, tenant: monarch-quantum }
 - { company: Pacific Defense, domain: pacific-defense.com, adapter: workable, tenant: pacific-defense }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Eyebot, domain: eyebot.com, adapter: ashby, tenant: eyebot }

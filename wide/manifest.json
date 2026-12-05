@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-05T22:54:44.877411+00:00",
+  "total_jobs": 18069,
+  "hash_buckets": 32,
+  "feed_mode": "wide",
+  "shards": [
+    {
+      "bucket": 0,
+      "filename": "jobs-bucket-00-0.json",
+      "job_count": 508,
+      "byte_size": 2095921
+    },
+    {
+      "bucket": 0,
+      "filename": "jobs-bucket-00-1.json",
+      "job_count": 66,
+      "byte_size": 327181
+    },
+    {
+      "bucket": 1,
+      "filename": "jobs-bucket-01-0.json",
+      "job_count": 510,
+      "byte_size": 2096124
+    },
+    {
+      "bucket": 1,
+      "filename": "jobs-bucket-01-1.json",
+      "job_count": 80,
+      "byte_size": 391704
+    },
+    {
+      "bucket": 2,
+      "filename": "jobs-bucket-02-0.json",
+      "job_count": 508,
+      "byte_size": 2096885
+    },
+    {
+      "bucket": 2,
+      "filename": "jobs-bucket-02-1.json",
+      "job_count": 61,
+      "byte_size": 334434
+    },
+    {
+      "bucket": 3,
+      "filename": "jobs-bucket-03-0.json",
+      "job_count": 503,
+      "byte_size": 2095912
+    },
+    {
+      "bucket": 3,
+      "filename": "jobs-bucket-03-1.json",
+      "job_count": 70,
+      "byte_size": 352159
+    },
+    {
+      "bucket": 4,
+      "filename": "jobs-bucket-04-0.json",
+      "job_count": 506,
+      "byte_size": 2094024
+    },
+    {
+      "bucket": 4,
+      "filename": "jobs-bucket-04-1.json",
+      "job_count": 52,
+      "byte_size": 275505
+    },
+    {
+      "bucket": 5,
+      "filename": "jobs-bucket-05-0.json",
+      "job_count": 501,
+      "byte_size": 2095065
+    },
+    {
+      "bucket": 5,
+      "filename": "jobs-bucket-05-1.json",
+      "job_count": 43,
+      "byte_size": 228602
+    },
+    {
+      "bucket": 6,
+      "filename": "jobs-bucket-06-0.json",
+      "job_count": 509,
+      "byte_size": 2095586
+    },
+    {
+      "bucket": 6,
+      "filename": "jobs-bucket-06-1.json",
+      "job_count": 62,
+      "byte_size": 317480
+    },
+    {
+      "bucket": 7,
+      "filename": "jobs-bucket-07-0.json",
+      "job_count": 495,
+      "byte_size": 2094262
+    },
+    {
+      "bucket": 7,
+      "filename": "jobs-bucket-07-1.json",
+      "job_count": 4,
+      "byte_size": 22294
+    },
+    {
+      "bucket": 8,
+      "filename": "jobs-bucket-08-0.json",
+      "job_count": 502,
+      "byte_size": 2095491
+    },
+    {
+      "bucket": 8,
+      "filename": "jobs-bucket-08-1.json",
+      "job_count": 25,
+      "byte_size": 141335
+    },
+    {
+      "bucket": 9,
+      "filename": "jobs-bucket-09-0.json",
+      "job_count": 515,
+      "byte_size": 2096225
+    },
+    {
+      "bucket": 9,
+      "filename": "jobs-bucket-09-1.json",
+      "job_count": 46,
+      "byte_size": 245822
+    },
+    {
+      "bucket": 10,
+      "filename": "jobs-bucket-10-0.json",
+      "job_count": 509,
+      "byte_size": 2095798
+    },
+    {
+      "bucket": 10,
+      "filename": "jobs-bucket-10-1.json",
+      "job_count": 78,
+      "byte_size": 393350
+    },
+    {
+      "bucket": 11,
+      "filename": "jobs-bucket-11-0.json",
+      "job_count": 503,
+      "byte_size": 2094637
+    },
+    {
+      "bucket": 11,
+      "filename": "jobs-bucket-11-1.json",
+      "job_count": 67,
+      "byte_size": 328905
+    },
+    {
+      "bucket": 12,
+      "filename": "jobs-bucket-12-0.json",
+      "job_count": 506,
+      "byte_size": 2094658
+    },
+    {
+      "bucket": 12,
+      "filename": "jobs-bucket-12-1.json",
+      "job_count": 53,
+      "byte_size": 285907
+    },
+    {
+      "bucket": 13,
+      "filename": "jobs-bucket-13-0.json",
+      "job_count": 500,
+      "byte_size": 2097010
+    },
+    {
+      "bucket": 13,
+      "filename": "jobs-bucket-13-1.json",
+      "job_count": 62,
+      "byte_size": 321314
+    },
+    {
+      "bucket": 14,
+      "filename": "jobs-bucket-14-0.json",
+      "job_count": 506,
+      "byte_size": 2094781
+    },
+    {
+      "bucket": 14,
+      "filename": "jobs-bucket-14-1.json",
+      "job_count": 57,
+      "byte_size": 285532
+    },
+    {
+      "bucket": 15,
+      "filename": "jobs-bucket-15-0.json",
+      "job_count": 505,
+      "byte_size": 2093845
+    },
+    {
+      "bucket": 15,
+      "filename": "jobs-bucket-15-1.json",
+      "job_count": 67,
+      "byte_size": 331349
+    },
+    {
+      "bucket": 16,
+      "filename": "jobs-bucket-16-0.json",
+      "job_count": 510,
+      "byte_size": 2092135
+    },
+    {
+      "bucket": 16,
+      "filename": "jobs-bucket-16-1.json",
+      "job_count": 87,
+      "byte_size": 450311
+    },
+    {
+      "bucket": 17,
+      "filename": "jobs-bucket-17-0.json",
+      "job_count": 504,
+      "byte_size": 2097038
+    },
+    {
+      "bucket": 17,
+      "filename": "jobs-bucket-17-1.json",
+      "job_count": 51,
+      "byte_size": 277527
+    },
+    {
+      "bucket": 18,
+      "filename": "jobs-bucket-18-0.json",
+      "job_count": 506,
+      "byte_size": 2097120
+    },
+    {
+      "bucket": 18,
+      "filename": "jobs-bucket-18-1.json",
+      "job_count": 80,
+      "byte_size": 388375
+    },
+    {
+      "bucket": 19,
+      "filename": "jobs-bucket-19-0.json",
+      "job_count": 508,
+      "byte_size": 2094111
+    },
+    {
+      "bucket": 19,
+      "filename": "jobs-bucket-19-1.json",
+      "job_count": 55,
+      "byte_size": 295948
+    },
+    {
+      "bucket": 20,
+      "filename": "jobs-bucket-20-0.json",
+      "job_count": 498,
+      "byte_size": 2094005
+    },
+    {
+      "bucket": 20,
+      "filename": "jobs-bucket-20-1.json",
+      "job_count": 20,
+      "byte_size": 107047
+    },
+    {
+      "bucket": 21,
+      "filename": "jobs-bucket-21-0.json",
+      "job_count": 505,
+      "byte_size": 2094932
+    },
+    {
+      "bucket": 21,
+      "filename": "jobs-bucket-21-1.json",
+      "job_count": 38,
+      "byte_size": 205574
+    },
+    {
+      "bucket": 22,
+      "filename": "jobs-bucket-22-0.json",
+      "job_count": 508,
+      "byte_size": 2096333
+    },
+    {
+      "bucket": 22,
+      "filename": "jobs-bucket-22-1.json",
+      "job_count": 85,
+      "byte_size": 429163
+    },
+    {
+      "bucket": 23,
+      "filename": "jobs-bucket-23-0.json",
+      "job_count": 507,
+      "byte_size": 2091601
+    },
+    {
+      "bucket": 23,
+      "filename": "jobs-bucket-23-1.json",
+      "job_count": 53,
+      "byte_size": 280037
+    },
+    {
+      "bucket": 24,
+      "filename": "jobs-bucket-24-0.json",
+      "job_count": 503,
+      "byte_size": 2094201
+    },
+    {
+      "bucket": 24,
+      "filename": "jobs-bucket-24-1.json",
+      "job_count": 68,
+      "byte_size": 340344
+    },
+    {
+      "bucket": 25,
+      "filename": "jobs-bucket-25-0.json",
+      "job_count": 510,
+      "byte_size": 2093160
+    },
+    {
+      "bucket": 25,
+      "filename": "jobs-bucket-25-1.json",
+      "job_count": 83,
+      "byte_size": 427885
+    },
+    {
+      "bucket": 26,
+      "filename": "jobs-bucket-26-0.json",
+      "job_count": 501,
+      "byte_size": 2096837
+    },
+    {
+      "bucket": 26,
+      "filename": "jobs-bucket-26-1.json",
+      "job_count": 34,
+      "byte_size": 190328
+    },
+    {
+      "bucket": 27,
+      "filename": "jobs-bucket-27-0.json",
+      "job_count": 511,
+      "byte_size": 2092388
+    },
+    {
+      "bucket": 27,
+      "filename": "jobs-bucket-27-1.json",
+      "job_count": 91,
+      "byte_size": 469258
+    },
+    {
+      "bucket": 28,
+      "filename": "jobs-bucket-28-0.json",
+      "job_count": 511,
+      "byte_size": 2093065
+    },
+    {
+      "bucket": 28,
+      "filename": "jobs-bucket-28-1.json",
+      "job_count": 58,
+      "byte_size": 292374
+    },
+    {
+      "bucket": 29,
+      "filename": "jobs-bucket-29-0.json",
+      "job_count": 504,
+      "byte_size": 2095803
+    },
+    {
+      "bucket": 29,
+      "filename": "jobs-bucket-29-1.json",
+      "job_count": 85,
+      "byte_size": 447861
+    },
+    {
+      "bucket": 30,
+      "filename": "jobs-bucket-30-0.json",
+      "job_count": 500,
+      "byte_size": 2092217
+    },
+    {
+      "bucket": 30,
+      "filename": "jobs-bucket-30-1.json",
+      "job_count": 47,
+      "byte_size": 248206
+    },
+    {
+      "bucket": 31,
+      "filename": "jobs-bucket-31-0.json",
+      "job_count": 507,
+      "byte_size": 2095190
+    },
+    {
+      "bucket": 31,
+      "filename": "jobs-bucket-31-1.json",
+      "job_count": 62,
+      "byte_size": 300933
+    }
+  ]
+}

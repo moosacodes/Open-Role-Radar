@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-05T22:54:44.877411+00:00",
+  "window_hours": 2,
+  "companies": [
+    {
+      "company_id": "ac080bb7908252dc",
+      "company_name": "Laminar",
+      "new_roles": 2,
+      "latest_first_seen_at": "2026-12-05T22:39:58.460024+00:00"
+    }
+  ]
+}

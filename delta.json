@@ -1,0 +1,363 @@
+{
+  "generated_at": "2026-12-05T22:54:44.877411+00:00",
+  "feed_mode": "strict",
+  "opened_count": 2,
+  "closed_count": 1,
+  "opened": [
+    "091e68815befd7480adeaeed7e42420c22023ed721dfcc353fdedda5d1ebae79",
+    "3f2e591eadcaeccfe108840cd3c9b1ab567f1ae1c285b026692450d8f47804f1"
+  ],
+  "closed": [
+    "f97288476b98baf3d912512ff3d48da39a794c4db5a66848aef8f152756633ab"
+  ],
+  "opened_truncated": false,
+  "opened_jobs": [
+    {
+      "job_id": "091e68815befd7480adeaeed7e42420c22023ed721dfcc353fdedda5d1ebae79",
+      "source_job_id": "b8bf92af-a213-4f50-a22c-4a2413c4ab87",
+      "requisition_id": null,
+      "company_id": "ac080bb7908252dc",
+      "company_name": "Laminar",
+      "title": "Laminar | Technical Intern",
+      "job_url": "https://jobs.ashbyhq.com/laminar-jobs/b8bf92af-a213-4f50-a22c-4a2413c4ab87",
+      "apply_url": "https://jobs.ashbyhq.com/laminar-jobs/b8bf92af-a213-4f50-a22c-4a2413c4ab87/application",
+      "careers_url": null,
+      "source_url": null,
+      "summary": "LAMINAR | TECHNICAL INTERN\nAbout Laminar\nLaminar (formerly SRE.ai http://SRE.ai) is an early-stage, AI-native startup on a mission to bring enterprise systems delivery without the turbulence. We build AI agents that automate Salesforce DevOps, giving organizations customized, executable workflows in place of slow, manual processes.\nWe're an ex-Google-led team, remote-first, with people across California, the UK, Spain, and India. Salesforce Ventures led our seed round, and we're well funded heading into our Series A. Our client roster includes McKesson, and we recently signed OpenAI.\nWe run flat. There's no middle management, and all of our engineers carry the title Member of Technical Staff. As an intern here, you'll work directly with the people building the product.\nAbout the Role\nAs a Technical Intern, you'll work alongside our engineering team on real, shipped work. This isn't a shadow-and-observe internship. You'll write code that ships, learn our stack, and see firsthand how a fast-moving AI startup operates.\nWhat You'll Need\n- Currently pursuing a BS or MS in Computer Science, Software Engineering, or a related technical field.\nNice to Have\n- Experience writing code in JavaScript/React, Python, or Go.\n- Hands-on experience building personal or research projects.\n- Familiarity with Git and standard CI/CD pipelines.\n- Understanding of relational database design and basic web application architecture.\n- Exposure to cloud infrastructure (e.g., AWS) and container orchestration (e.g., Kubernetes).\n- Experience using AI coding assistants, such as Claude, to develop and review software.\nWe don't expect every applicant to check every box. If the work excites you, apply anyway.",
+      "career_level": "internship",
+      "career_level_confidence": 0.87,
+      "employment_type": "unknown",
+      "disciplines": {
+        "primary": "software",
+        "secondary": [
+          "cloud",
+          "devops",
+          "infrastructure"
+        ],
+        "confidence": 0.7
+      },
+      "skills": [
+        "AWS",
+        "CI/CD",
+        "Git",
+        "Go",
+        "JavaScript",
+        "Kubernetes",
+        "Python",
+        "React"
+      ],
+      "locations": [
+        {
+          "raw": "San Francisco",
+          "city": "San Francisco",
+          "region": null,
+          "country": null,
+          "country_code": null,
+          "continent": null
+        }
+      ],
+      "workplace_type": "hybrid",
+      "remote_scope": "country_limited",
+      "remote_allowed_countries": [
+        "GB",
+        "IN"
+      ],
+      "remote_allowed_regions": [],
+      "source_posted_at": "2026-08-31T00:42:46.232000Z",
+      "first_seen_at": "2026-12-05T22:39:58.460024Z",
+      "last_seen_at": "2026-12-05T22:39:58.460024Z",
+      "last_changed_at": null,
+      "closed_at": null,
+      "reopened_at": null,
+      "application_deadline": null,
+      "expected_start_date": null,
+      "expected_end_date": null,
+      "duration_months": null,
+      "academic_term": "unknown",
+      "compensation": null,
+      "education": {
+        "student_required": null,
+        "return_to_school_required": null,
+        "degree_levels": [],
+        "graduation_years": [],
+        "majors": [],
+        "academic_years": []
+      },
+      "eligibility": {
+        "work_authorization": null,
+        "explicit_allowed_countries": [],
+        "explicit_excluded_countries": [],
+        "citizenship_requirements": [],
+        "residency_requirements": [],
+        "security_clearance": null,
+        "export_control_restrictions": false,
+        "language_requirements": [
+          "Startup"
+        ],
+        "origin_match": "unknown"
+      },
+      "mobility": {
+        "visa_sponsorship": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "immigration_assistance": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "international_candidates": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "relocation_assistance": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "relocation_stipend": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "moving_expenses": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "airfare": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "travel_reimbursement": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "housing_provided": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "housing_stipend": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "temporary_housing": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "fully_funded_relocation": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        }
+      },
+      "provenance": {
+        "adapter": "ashby",
+        "source_id": "968bab08be0528b3",
+        "source_job_id": "b8bf92af-a213-4f50-a22c-4a2413c4ab87",
+        "fetched_at": "2026-12-05T22:39:58.460024Z",
+        "source_posted_at": "2026-08-31T00:42:46.232000Z",
+        "first_seen_at": "2026-12-05T22:39:58.460024Z",
+        "parser_version": "1.0.0",
+        "classification_version": "1.0.0",
+        "content_hash": "ae222a7fa5c58f7a6a02ddd638820992eddb30392b40bcc39b08b0821422a577",
+        "source_health_at_fetch": "healthy",
+        "first_party_verified": false
+      },
+      "lifecycle": "open",
+      "extra": {
+        "team": "Engineering and Research",
+        "company_name": "Laminar"
+      }
+    },
+    {
+      "job_id": "3f2e591eadcaeccfe108840cd3c9b1ab567f1ae1c285b026692450d8f47804f1",
+      "source_job_id": "6d5fdc20-e1df-483d-91ca-ef2d1b05749a",
+      "requisition_id": null,
+      "company_id": "ac080bb7908252dc",
+      "company_name": "Laminar",
+      "title": "Laminar | Intern",
+      "job_url": "https://jobs.ashbyhq.com/laminar-jobs/6d5fdc20-e1df-483d-91ca-ef2d1b05749a",
+      "apply_url": "https://jobs.ashbyhq.com/laminar-jobs/6d5fdc20-e1df-483d-91ca-ef2d1b05749a/application",
+      "careers_url": null,
+      "source_url": null,
+      "summary": "Laminar | Intern\nAbout Laminar\nLaminar (formerly SRE.ai http://SRE.ai) is an early-stage, AI-native startup on a mission to bring enterprise systems delivery without the turbulence. We build AI agents that automate Salesforce DevOps, giving organizations customized, executable workflows in place of slow, manual processes.\nWe're an ex-Google-led team, remote-first, with people across California, the UK, Spain, and India. Salesforce Ventures led our seed round, and we're well funded heading into our Series A. Our client roster includes McKesson, and we recently signed OpenAI.\nWe run flat. There's no middle management here. As an intern, you'll work directly with the people building the company, not through layers of process.\nAbout the Role\nThis internship covers our non-technical functions: operations, go-to-market, product, and design. You'll be placed based on team need and your interests, and you'll get real ownership from day one, not busywork.\nWhat You'll Need\n- Currently pursuing a bachelor's or master's degree in business, marketing, design, communications, or a related field.\nNice to Have\n- Prior internship or project experience in ops, marketing, sales, product, or design.\n- Comfort working independently in a remote, fast-moving environment.\n- Strong written communication, since most collaboration here happens async.\n- Interest in early-stage startups and how they operate.\nWe don't expect every applicant to check every box. If the work excites you, apply anyway.",
+      "career_level": "internship",
+      "career_level_confidence": 0.87,
+      "employment_type": "unknown",
+      "disciplines": {
+        "primary": "devops",
+        "secondary": [
+          "product",
+          "sre",
+          "systems"
+        ],
+        "confidence": 0.5
+      },
+      "skills": [
+        "Go"
+      ],
+      "locations": [
+        {
+          "raw": "San Francisco",
+          "city": "San Francisco",
+          "region": null,
+          "country": null,
+          "country_code": null,
+          "continent": null
+        }
+      ],
+      "workplace_type": "hybrid",
+      "remote_scope": "country_limited",
+      "remote_allowed_countries": [
+        "GB",
+        "IN"
+      ],
+      "remote_allowed_regions": [],
+      "source_posted_at": "2026-08-31T01:31:57.273000Z",
+      "first_seen_at": "2026-12-05T22:39:58.460024Z",
+      "last_seen_at": "2026-12-05T22:39:58.460024Z",
+      "last_changed_at": null,
+      "closed_at": null,
+      "reopened_at": null,
+      "application_deadline": null,
+      "expected_start_date": null,
+      "expected_end_date": null,
+      "duration_months": null,
+      "academic_term": "unknown",
+      "compensation": null,
+      "education": {
+        "student_required": null,
+        "return_to_school_required": null,
+        "degree_levels": [],
+        "graduation_years": [],
+        "majors": [],
+        "academic_years": []
+      },
+      "eligibility": {
+        "work_authorization": null,
+        "explicit_allowed_countries": [],
+        "explicit_excluded_countries": [],
+        "citizenship_requirements": [],
+        "residency_requirements": [],
+        "security_clearance": null,
+        "export_control_restrictions": false,
+        "language_requirements": [
+          "Startup"
+        ],
+        "origin_match": "unknown"
+      },
+      "mobility": {
+        "visa_sponsorship": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "immigration_assistance": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "international_candidates": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "relocation_assistance": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "relocation_stipend": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "moving_expenses": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "airfare": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "travel_reimbursement": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "housing_provided": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "housing_stipend": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "temporary_housing": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        },
+        "fully_funded_relocation": {
+          "status": "unknown",
+          "confidence": 0.0,
+          "extraction_rule": null,
+          "evidence_excerpt": null
+        }
+      },
+      "provenance": {
+        "adapter": "ashby",
+        "source_id": "968bab08be0528b3",
+        "source_job_id": "6d5fdc20-e1df-483d-91ca-ef2d1b05749a",
+        "fetched_at": "2026-12-05T22:39:58.460024Z",
+        "source_posted_at": "2026-08-31T01:31:57.273000Z",
+        "first_seen_at": "2026-12-05T22:39:58.460024Z",
+        "parser_version": "1.0.0",
+        "classification_version": "1.0.0",
+        "content_hash": "20966217b76cabb603b2da3c20ee17a2c169556da20fac0afcec7c65c5a6ba1c",
+        "source_health_at_fetch": "healthy",
+        "first_party_verified": false
+      },
+      "lifecycle": "open",
+      "extra": {
+        "team": "Operations",
+        "company_name": "Laminar"
+      }
+    }
+  ]
+}

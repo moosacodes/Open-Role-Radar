@@ -3159,3 +3159,7 @@
 - { company: Evio, domain: evio.com, adapter: greenhouse, tenant: evio }
 - { company: Tactile Medical, domain: tactile-medical.com, adapter: greenhouse, tenant: tactilemedical }
 - { company: TerraPower, domain: terrapower.com, adapter: greenhouse, tenant: terrapowerllc }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Spade, domain: spade.com, adapter: ashby, tenant: spade }
+- { company: Dallas Behavioral Healthcare Hospital, domain: dallas-behavioral-healthcare-hospital.com, adapter: workable, tenant: dbhh }

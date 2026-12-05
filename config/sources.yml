@@ -3150,3 +3150,12 @@
 
 # --- Seeded from SimplifyJobs listings ---
 - { company: Eyebot, domain: eyebot.com, adapter: ashby, tenant: eyebot }
+
+# --- Seeded from SimplifyJobs listings ---
+- { company: Abaka AI, domain: abaka-ai.com, adapter: ashby, tenant: abaka.ai }
+- { company: Code Metal, domain: code-metal.com, adapter: ashby, tenant: code-metal }
+- { company: Rescale, domain: rescale.com, adapter: ashby, tenant: rescale }
+- { company: Ambiq, domain: ambiq.com, adapter: greenhouse, tenant: ambiqmicroinc }
+- { company: Evio, domain: evio.com, adapter: greenhouse, tenant: evio }
+- { company: Tactile Medical, domain: tactile-medical.com, adapter: greenhouse, tenant: tactilemedical }
+- { company: TerraPower, domain: terrapower.com, adapter: greenhouse, tenant: terrapowerllc }
